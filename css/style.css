@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  background-color: #191F35;
+}
+
+body {
+  background-color: #ddcecd;
+  color: #000000  ;
+  font-family: 'Ubuntu', sans-serif;
+  margin: 5%;
+}
+
+header h1,
+header h2 {
+  font-weight: normal;
+  line-height: 1;
+}
+
+header h2 {
+  margin-top: 5px;
+  opacity: 0.5;
+}
+
+h1{
+  font-size: 4em;
+}
+
+h2{
+  font-size: 1.3em;
+}
+
+h3{
+  font-size: 1.3em;
+  margin-bottom: 1%;
+}
+
+h4{
+  font-size: 1.3em;
+  margin-top: 5%;
+}
+
+.contenido{
+  background-color: #eee5e5;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  width: 80%;
+  margin: 0 auto;
+   position: relative;
+  z-index: 1;
+}
+
+.cabecera{
+  position: relative;
+}
+
+.cabecera::before {
+ content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('img/foto.jpeg'); 
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.3; 
+  z-index: -1; 
+}
+
+.foto_perfil{
+  width: 280px; 
+  height: 280px; 
+  border-radius: 50%; 
+  overflow: hidden; 
+  display: inline-block;
+  vertical-align: middle;
+  border: 7px solid #37392e;
+  margin: 5%;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+
+.foto_perfil img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* recorta la imagen correctamente */
+  object-position: center; /* centra la cara */
+  display: block;
+}
+
+.nombre{
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 1%;
+  text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+
+.informacion_personal i{
+    font-size: 0.8em;
+    color: #37392e;
+    background: #fff;
+    border-radius: 2em;
+    padding: 2px;
+    width: 1.5em;
+    height: 1.5em;
+    text-align: center;
+    vertical-align: center;
+    line-height: 1.5em; 
+}
+
+.experiencia{
+  padding: 2%;
+}
+
+.contenido_2{
+  display: flex;
+  width: 100%;
+  gap: 30px;
+}
+
+.informacion_personal{
+  display: inline-block;
+  vertical-align: top;
+  background-color: #37392e;
+  color: #fff;
+  padding: 5%;
+  width: 28%;
+}
+
+.presentacion{
+  text-align: justify;
+}
+
+.sector {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+  transform-origin: left;
+}
+
+.año{
+  float: right;
+  font-weight: bold;
+}
+
+.clear{
+  clear: both;
+}
+
+/*------------------responsive -------------------*/
+@media (max-width: 900px) {
+
+  body{
+    margin: 2%;
+  }
+
+  .contenido{
+    width: 95%;
+  }
+
+  .contenido_2{
+    flex-direction: column; /* columnas se vuelven una debajo de la otra */
+  }
+
+  .informacion_personal{
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .presentacion{
+    width: 100%;
+  }
+
+  .foto_perfil{
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .nombre{
+    display: block;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  h1{
+    font-size: 2.5em;
+  }
+
+  h2{
+    font-size: 1.1em;
+  }
+
+  h3{
+    font-size: 1.1em;
+  }
+
+  p, li{
+    font-size: 0.95em;
+  }
+
+}
